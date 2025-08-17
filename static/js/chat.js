@@ -1,3 +1,4 @@
+
 function sendMessage() {
     const input = document.getElementById('user-input');
     const chatBox = document.getElementById('chat-box');
@@ -16,3 +17,13 @@ function sendMessage() {
         chatBox.scrollTop = chatBox.scrollHeight;
     });
 }
+
+// Add event listener for Enter key
+document.addEventListener('DOMContentLoaded', function() {
+    const input = document.getElementById('user-input');
+    input.addEventListener('keydown', function(event) {
+        if (event.key === 'Enter') {
+            sendMessage();
+        }
+    });
+});
